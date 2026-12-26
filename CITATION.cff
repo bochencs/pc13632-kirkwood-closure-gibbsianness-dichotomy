@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Gibbsianness of the Kirkwood Closure Point Process Beyond Small Density (PC-13632)"
+message: "If you use this work, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: "University of Hong Kong"
+repository-code: "https://github.com/bochencs/pc13632-kirkwood-closure-gibbsianness-dichotomy"
+license: MIT
+date-released: "2026-12-26"
